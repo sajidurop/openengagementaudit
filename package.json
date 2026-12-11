@@ -1,0 +1,16 @@
+{
+  "name": "openengagementaudit",
+  "version": "1.0.0",
+  "description": "OpenEngagementAudit: Calculate your real engagement rate and grade it. In simple words: enter your numbers and see if your engagement is good for your size. Free, open-source, self-hosted Instagram growth audit + the 30-day growth plan ebook at growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "engagement rate calculator",
+    "instagram engagement audit"
+  ]
+}
